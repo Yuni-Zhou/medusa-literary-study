@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14251f">
+  <meta name="description" content="A literary study of Carol Ann Duffy’s Medusa: reading studio, author context and critical lenses.">
+  <title>Medusa — Beyond the Monster</title>
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="poem.js"></script>
+  <script defer src="content.js"></script>
+  <script defer src="art.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="masthead">
+    <div class="masthead-inner">
+      <a class="brand" href="#before" aria-label="Medusa — Before Reading"><span class="brand-mark" aria-hidden="true">M</span><span>MEDUSA<small>BEYOND THE MONSTER</small></span></a>
+      <span id="header-course" class="course"></span>
+      <a class="header-progress" href="#studio"><span id="header-count">0/8 read</span><span class="progress-dots" id="header-dots" aria-hidden="true"></span></a>
+    </div>
+  </header>
+
+  <div class="hero">
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="kicker"><span class="small-rule"></span> Carol Ann Duffy <span class="dot">·</span> 1999</p>
+        <h1>Medusa<span>Beyond the Monster</span></h1>
+        <p class="hero-tagline" id="hero-tagline"></p>
+        <p class="hero-intro" id="hero-intro"></p>
+        <a class="primary-button" href="#studio">Enter the reading studio <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="hero-visual">
+        <canvas id="hero-art" role="img" aria-label="Original ink illustration of Medusa with curled serpents, a fractured marble face and a golden disc"></canvas>
+        <span class="art-caption">Original illustration · Medusa</span>
+      </div>
+    </div>
+  </div>
+
+  <nav class="tab-shell" aria-label="Study sections">
+    <div class="tabs" role="tablist" aria-label="Study sections">
+      <button id="tab-author" role="tab" aria-controls="panel-author" data-tab="author">About the Author</button>
+      <button id="tab-studio" role="tab" aria-controls="panel-studio" data-tab="studio">Reading Studio</button>
+      <button id="tab-poem" role="tab" aria-controls="panel-poem" data-tab="poem">Full Poem</button>
+      <button id="tab-before" role="tab" aria-controls="panel-before" data-tab="before">Before Reading</button>
+      <button id="tab-lenses" role="tab" aria-controls="panel-lenses" data-tab="lenses">Critical Lenses</button>
+    </div>
+  </nav>
+
+  <main id="main" tabindex="-1">
+    <section id="panel-author" class="panel" role="tabpanel" aria-labelledby="tab-author" hidden></section>
+    <section id="panel-studio" class="panel" role="tabpanel" aria-labelledby="tab-studio" hidden></section>
+    <section id="panel-poem" class="panel" role="tabpanel" aria-labelledby="tab-poem" hidden></section>
+    <section id="panel-before" class="panel" role="tabpanel" aria-labelledby="tab-before" hidden></section>
+    <section id="panel-lenses" class="panel" role="tabpanel" aria-labelledby="tab-lenses" hidden></section>
+    <noscript><p>Please enable JavaScript to use this reading studio. Read the original poem at <a href="https://www.scottishpoetrylibrary.org.uk/poem/medusa/">Scottish Poetry Library</a>.</p></noscript>
+  </main>
+  <footer><div class="footer-inner"><div><b>Medusa <i>— Beyond the Monster</i></b><p id="footer-course"></p></div><div class="footer-name">Prepared by <strong id="footer-name"></strong><p>Original study commentary and illustrations.</p></div></div></footer>
+</body>
+</html>
